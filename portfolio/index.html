@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zeynep Albayrak · Analytics Portfolio</title>
+<meta name="description" content="Zeynep Albayrak — analytics and growth. Case studies in marketing measurement, experimentation, analytics implementation and growth analytics.">
+<style>
+:root{
+  --bg:#FAF8F4;--ink:#1C1B1F;--muted:#5E5B66;--line:#E4DFD6;--accent:#2F5D50;--accent-soft:#E3EDE8;--card:#FFFFFF;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#141317;--ink:#F1EEE8;--muted:#A8A3AE;--line:#2C2A31;--accent:#8CC5B2;--accent-soft:#1F2B27;--card:#1B1A1F}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:880px;margin:0 auto;padding:0 24px}
+header{padding:72px 0 40px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+h1{font-family:ui-serif,Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(34px,5vw,48px);line-height:1.1;margin:0 0 18px;letter-spacing:-.01em}
+.lede{font-size:19px;max-width:680px;margin:0 0 26px;color:var(--ink)}
+.lede span{color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;background:var(--card)}
+.links a:hover{text-decoration:none;border-color:var(--accent)}
+nav{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:22px;overflow-x:auto;padding-top:12px;padding-bottom:12px;font-size:14px;font-weight:600}
+nav a{color:var(--muted);white-space:nowrap}
+nav a:hover{color:var(--ink);text-decoration:none}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-family:ui-serif,Georgia,serif;font-weight:600;font-size:28px;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 30px;max-width:640px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:6px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.fact b{display:block;font-size:15px;margin-bottom:2px}
+.fact span{color:var(--muted);font-size:14px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px 28px 24px;margin:0 0 22px}
+.case-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:baseline;margin-bottom:6px}
+.case h3{font-size:21px;line-height:1.3;margin:0;font-weight:700}
+.where{font-size:13px;color:var(--muted);white-space:nowrap}
+.status{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:3px 10px;margin:6px 0 14px}
+.grid{display:grid;grid-template-columns:150px 1fr;gap:10px 20px;margin:0}
+.grid dt{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+.grid dd{margin:0}
+.grid ul{margin:0;padding-left:18px}
+.grid li{margin:0 0 4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.artifact{display:inline-block;margin-top:14px;font-size:14px;font-weight:600}
+.tags span{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.principle{border-left:3px solid var(--accent);padding:4px 0 4px 16px}
+.principle b{display:block;margin-bottom:4px}
+.principle p{margin:0;color:var(--muted)}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.timeline li:first-child{border-top:0}
+.timeline .when{color:var(--muted);font-size:14px;padding-top:2px}
+.timeline b{display:block}
+.timeline span{color:var(--muted);font-size:15px}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.tools div b{display:block;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.side{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media (max-width:640px){.side{grid-template-columns:1fr}}
+.side .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:flex;flex-direction:column}
+.side h3{font-size:18px;margin:0 0 2px}
+.side .role{font-size:13px;color:var(--muted);margin-bottom:10px}
+.side p{margin:0 0 12px;font-size:15px}
+.side .card a{margin-top:auto;font-size:14px;font-weight:600}
+footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
+.note{font-size:14px;color:var(--muted);margin-top:18px}
+@media (max-width:640px){
+  header{padding:48px 0 32px}
+  .case{padding:22px 20px}
+  .grid{grid-template-columns:1fr;gap:2px}
+  .grid dd{margin-bottom:12px}
+  .timeline li{grid-template-columns:1fr;gap:2px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Analytics portfolio</p>
+    <h1>Zeynep Albayrak</h1>
+    <p class="lede">I work where analytics meets growth: helping marketing, product and commercial teams find out what actually works, and turning that into decisions. Outside my day job I build things of my own: I co-founded a café, created a design brand, launched e-commerce stores and shipped an iOS game. <span>8 years across e-commerce, marketplaces, quick commerce, telecom and retail. Based in Istanbul, open to relocating within the EU and UK.</span></p>
+    <div class="links">
+      <a href="mailto:azeynepalbayrak@gmail.com">azeynepalbayrak@gmail.com</a>
+      <a href="https://www.linkedin.com/in/albayrakzeynep">LinkedIn</a>
+      <a href="https://github.com/zeynepalbayrak">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#work">Case studies</a>
+    <a href="#approach">How I measure</a>
+    <a href="#experience">Experience</a>
+    <a href="#side">Side projects</a>
+    <a href="#tools">Toolbox</a>
+  </div>
+</nav>
+
+<main>
+
+<section id="about">
+  <div class="wrap">
+    <h2>What I do</h2>
+    <p class="sub">My work sits where analytics meets the business: measuring whether a campaign, offer or product change really moved the needle, and making sure the data behind that answer can be trusted.</p>
+    <div class="facts">
+      <div class="fact"><b>Experimentation</b><span>A/B tests, lift tests and geo tests with matched test and control groups</span></div>
+      <div class="fact"><b>Measurement</b><span>Attribution, funnel and cohort analysis, marketing efficiency</span></div>
+      <div class="fact"><b>Analytics foundations</b><span>Tracking design, implementation audits, data quality</span></div>
+      <div class="fact"><b>Decision support</b><span>Executive reporting, self-service dashboards, internal consulting</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Case studies</h2>
+    <p class="sub">Selected work, told as problem, approach and outcome. Company data stays confidential, so outcomes are described by direction rather than figures.</p>
+
+    <article class="case">
+      <div class="case-head"><h3>Testing a new-customer incentive with warehouse-level geo tests</h3><span class="where">Getir · France, Italy, Iberia</span></div>
+      <dl class="grid">
+        <dt>Context</dt>
+        <dd>An app-first quick-commerce business scaling in three European markets. New customers received a discount spread over their first five orders, and that ladder was a major lever for acquisition cost.</dd>
+        <dt>Question</dt>
+        <dd>Could a lower, flatter incentive ladder keep new customers ordering while costing less, at a time when outdoor advertising was being reduced?</dd>
+        <dt>Approach</dt>
+        <dd><ul>
+          <li>Paired warehouses whose areas behaved similarly, and ran one as test and one as control, so the comparison was area against area rather than before against after.</li>
+          <li>Ran A/B tests on promo mechanics and paid creatives alongside the geo tests.</li>
+          <li>Tracked acquisition cost, funnels and retention cohorts by market in real-time Tableau dashboards.</li>
+        </ul></dd>
+        <dt>Outcome</dt>
+        <dd>Results fed into how discount levels were tuned for each market's growth phase, with winning mechanics rolled out more widely.</dd>
+      </dl>
+      <div class="tags"><span>Geo testing</span><span>Incrementality</span><span>Promo economics</span><span>Tableau</span><span>Multi-market</span></div>
+      <a class="artifact" href="https://github.com/zeynepalbayrak/geo-lift-testing/blob/main/geo_test_case_study.ipynb">See the method rebuilt on synthetic data → notebook</a>
+    </article>
+
+    <article class="case">
+      <div class="case-head"><h3>Challenging a long-running loyalty campaign with a lift test</h3><span class="where">Decathlon Turkey</span></div>
+      <span class="status">In progress</span>
+      <dl class="grid">
+        <dt>Context</dt>
+        <dd>A loyalty mechanic (member points above a spend threshold) had been used on special days for a long time without ever being tested against an alternative.</dd>
+        <dt>Question</dt>
+        <dd>Does the campaign create extra spending, or does it mostly reward purchases that would have happened anyway? And would a different offer work better?</dd>
+        <dt>Approach</dt>
+        <dd><ul>
+          <li>Phase 1 (running): a lift test on digital customers the business wants to move towards omnichannel shopping, comparing offers against a control group.</li>
+          <li>Phase 2 (designed): a store-level geo test, pairing test and control stores in the same city with similar customer profiles.</li>
+        </ul></dd>
+        <dt>Why it matters</dt>
+        <dd>It replaces a habit with evidence: the decision on whether to keep, change or drop the campaign will rest on measured incremental impact rather than on campaign-period sales alone.</dd>
+      </dl>
+      <div class="tags"><span>Lift testing</span><span>Test design</span><span>CRM</span><span>Databricks</span><span>Omnichannel</span></div>
+      <a class="artifact" href="https://github.com/zeynepalbayrak/geo-lift-testing/blob/main/loyalty_lift_test_design.md">Read the one-page test design →</a>
+    </article>
+
+    <article class="case">
+      <div class="case-head"><h3>Moving paid budget towards the products people actually buy</h3><span class="where">Turkcell · e-commerce</span></div>
+      <dl class="grid">
+        <dt>Context</dt>
+        <dd>Paid campaigns were driving traffic to products that converted poorly on site, while several products converted well from direct and organic traffic but received little paid support.</dd>
+        <dt>Approach</dt>
+        <dd><ul>
+          <li>Ranked products by on-site conversion and add-to-cart rates across traffic sources.</li>
+          <li>Recommended to the paid media team which products to promote, with the aim of bringing in traffic that browses and buys.</li>
+        </ul></dd>
+        <dt>Outcome</dt>
+        <dd>Switching paid support away from low-converting products increased sales and made the same budget work harder.</dd>
+      </dl>
+      <div class="tags"><span>Marketing efficiency</span><span>Conversion analysis</span><span>Paid media</span><span>GA4</span></div>
+    </article>
+
+    <article class="case">
+      <div class="case-head"><h3>From funnel drop-offs to on-site fixes</h3><span class="where">Turkcell · e-commerce</span></div>
+      <dl class="grid">
+        <dt>Context</dt>
+        <dd>Weekly tracking of funnel metrics showed where traffic was being lost, but the fixes had to come from many teams.</dd>
+        <dt>Approach</dt>
+        <dd><ul>
+          <li>Designed tests with the CRO team, for example surfacing existing offers on high-traffic, high-bounce pages.</li>
+          <li>Used Insider to show a clearer message and next step for a frequently recurring payment error, instead of waiting for a slower IT text change.</li>
+          <li>Set up segment-based on-site campaigns, such as targeted offers for customers who had visited but not bought in recent months, and related campaigns on relevant pages during peak periods like Black Friday.</li>
+          <li>Measured campaigns from segment and funnel analysis against control groups; for simple placements, made the limits of event-to-conversion reporting explicit.</li>
+        </ul></dd>
+        <dt>What I learned</dt>
+        <dd>Placements judged only on event-to-conversion rates are much weaker evidence than a test against a control group. Sometimes reach wins for commercial reasons; when it does, I say clearly what the numbers can and cannot prove.</dd>
+      </dl>
+      <div class="tags"><span>Funnel analysis</span><span>CRO</span><span>Segmentation</span><span>Insider</span><span>Control groups</span></div>
+    </article>
+
+    <article class="case">
+      <div class="case-head"><h3>Rebuilding app and web measurement for the GA4 migration</h3><span class="where">Turkcell</span></div>
+      <dl class="grid">
+        <dt>Context</dt>
+        <dd>Reporting for Turkcell's app and e-commerce website had to move to GA4. Rather than lifting the old setup across, it was a chance to rethink what was measured and how, without losing the numbers teams relied on.</dd>
+        <dt>Approach</dt>
+        <dd><ul>
+          <li>Owned the migration strategy end to end.</li>
+          <li>Rebuilt the app's entire event structure from scratch, defining events and parameters for each screen type.</li>
+          <li>Set the measurement strategy for the website page by page, so each page type tracked the actions that mattered for it.</li>
+          <li>Made webview traffic inside the app separable from native app measurement, so in-app web journeys were no longer mixed into native or web numbers.</li>
+          <li>Ran the implementation with an analytics agency, validated Adjust attribution and app event tracking, then migrated reporting and dashboards and automated SQL reporting in Looker Studio.</li>
+          <li>Trained stakeholders on the new setup and dashboards.</li>
+        </ul></dd>
+        <dt>Outcome</dt>
+        <dd>A clean, consistent tracking foundation across app, web and webview, with migrated dashboards and teams trained to use them.</dd>
+      </dl>
+      <div class="tags"><span>GA4</span><span>Event taxonomy</span><span>App &amp; webview tracking</span><span>Measurement strategy</span><span>Tracking QA</span><span>Adjust</span><span>Looker Studio</span><span>Agency management</span></div>
+    </article>
+
+    <p class="note">Earlier in my career at Hepsiburada I planned and analysed big-bet campaigns such as Black Friday and Back to School, built SQL-based audiences for CRM, and audited analytics implementations, which is where much of this toolkit started.</p>
+  </div>
+</section>
+
+<section id="approach">
+  <div class="wrap">
+    <h2>How I measure</h2>
+    <p class="sub">A few principles I apply to every analysis that ends in a decision.</p>
+    <div class="principles">
+      <div class="principle"><b>Attribution is not incrementality</b><p>Attribution shows which touchpoints were involved; a test against a control group shows what the spend actually caused. I use the first for day-to-day steering and the second for big decisions.</p></div>
+      <div class="principle"><b>Compare like with like</b><p>When users can't be randomised, I pair similar markets, warehouses or stores and compare them over the same period instead of reading a before-and-after.</p></div>
+      <div class="principle"><b>Trust the data first</b><p>Before an insight reaches leadership, I check the tracking and the numbers behind it. A clear answer on broken data is worse than no answer.</p></div>
+      <div class="principle"><b>Say how sure we are</b><p>I separate causal results from directional signals, so teams know which findings can carry a budget decision.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ul class="timeline">
+      <li><div class="when">Oct 2025 – present</div><div><b>Decathlon · Senior Data Analyst</b><span>Monthly reporting to the Country CEO, data quality, self-service dashboards for five business teams, experimentation and AI-driven automation.</span></div></li>
+      <li><div class="when">Jan – Sep 2025</div><div><b>We Süreyya · Co-Founder</b><span>Full-time operational ownership of the coffee shop and community space I co-founded in 2021.</span></div></li>
+      <li><div class="when">2023 – 2025</div><div><b>Turkcell · Traffic Growth, Analytics &amp; Insight Manager</b><span>Attribution and lift testing, GA4 migration, CRO and on-site testing, analytics agency management.</span></div></li>
+      <li><div class="when">2021 – 2023</div><div><b>Getir · Growth Marketing Executive, EU</b><span>Promo-led acquisition across France, Italy and Iberia, geo tests, CAC and cohort dashboards.</span></div></li>
+      <li><div class="when">2021</div><div><b>GittiGidiyor (eBay) · Revenue Growth Supervisor</b><span>Category-, seller- and pricing-level revenue opportunities on a two-sided marketplace.</span></div></li>
+      <li><div class="when">2020 – 2021</div><div><b>Ommetrics · Marketing Analytics Consultant</b><span>Client-facing analytics consulting.</span></div></li>
+      <li><div class="when">2018 – 2020</div><div><b>Hepsiburada · Campaign, CRM and Insight Analytics</b><span>Promoted twice in two years: Jr. Campaign Analyst, CRM Data Analyst, Analytics &amp; Insight Specialist.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="side">
+  <div class="wrap">
+    <h2>Beyond analytics</h2>
+    <p class="sub">Things I have built and run myself. They keep me close to the other side of the numbers: customers, products, prices and the day-to-day of a small business.</p>
+    <div class="side">
+      <div class="card">
+        <h3>We Süreyya</h3>
+        <div class="role">Co-Founder · 2021 – present</div>
+        <p>A coffee shop and community space I co-founded and run alongside my corporate career: day-to-day operations, suppliers and finances. I designed the website and run the Instagram account.</p>
+        <a href="https://wesureyya.com">wesureyya.com →</a>
+      </div>
+      <div class="card">
+        <h3>Palma Studio</h3>
+        <div class="role">Website &amp; e-commerce</div>
+        <p>A brand of handmade crocheted and knit headwear. I designed the online store and launched its e-commerce on Shopify, and I am now managing the move of the site to Cloudflare.</p>
+        <a href="https://palmastudio.ist">palmastudio.ist →</a>
+      </div>
+      <div class="card">
+        <h3>Bon Bon Studio</h3>
+        <div class="role">Founder · Brand &amp; product design · 2026</div>
+        <p>My own design brand of colourful home objects, made to order in Istanbul: vases and lighter cases in named models and a small colour range. I designed the products, the logo and the brand identity from scratch, priced the range against niche design brands rather than commodity makers, and planned the launch: a pre-order test with existing followers before opening the online store on Shopier.</p>
+        <a href="https://www.shopier.com/bonbonstudio">Shop on Shopier →</a>
+      </div>
+      <div class="card">
+        <h3>Wobble Tower: Jelly Stack</h3>
+        <div class="role">Indie iOS game · 2026</div>
+        <p>My first iOS game, built with Python and AI-assisted development and taken through App Store review. A social app is in development.</p>
+        <a href="/block-stack/">Game page →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <h2>Toolbox</h2>
+    <div class="tools">
+      <div><b>Data</b>SQL, Python, Databricks, BigQuery, Hive, AWS</div>
+      <div><b>BI</b>Tableau, Looker Studio, Power BI, Qlik Sense</div>
+      <div><b>Product &amp; marketing analytics</b>GA4, Firebase, Mixpanel, Amplitude, Insider, AppsFlyer, Adjust, Sensor Tower</div>
+      <div><b>AI</b>Claude, Codex, Gemini, NotebookLM</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">Zeynep Albayrak · Istanbul · <a href="mailto:azeynepalbayrak@gmail.com">azeynepalbayrak@gmail.com</a> · <a href="/">Apps</a></div>
+</footer>
+
+</body>
+</html>
