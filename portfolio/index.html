@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zeynep Albayrak · Analytics Portfolio</title>
-<meta name="description" content="Zeynep Albayrak — analytics and growth. Case studies in marketing measurement, experimentation, analytics implementation and growth analytics.">
+<meta name="description" content="Zeynep Albayrak — analytics and growth. Case studies in AI transformation, marketing measurement, experimentation, analytics implementation and growth analytics.">
 <style>
 :root{
   --bg:#FAF8F4;--ink:#1C1B1F;--muted:#5E5B66;--line:#E4DFD6;--accent:#2F5D50;--accent-soft:#E3EDE8;--card:#FFFFFF;
@@ -33,7 +33,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 section{padding:56px 0;border-bottom:1px solid var(--line)}
 h2{font-family:ui-serif,Georgia,serif;font-weight:600;font-size:28px;margin:0 0 8px}
 .sub{color:var(--muted);margin:0 0 30px;max-width:640px}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:6px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:6px}
 .fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
 .fact b{display:block;font-size:15px;margin-bottom:2px}
 .fact span{color:var(--muted);font-size:14px}
@@ -86,7 +86,7 @@ footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
   <div class="wrap">
     <p class="eyebrow">Analytics portfolio</p>
     <h1>Zeynep Albayrak</h1>
-    <p class="lede">I work where analytics meets growth: helping marketing, product and commercial teams find out what actually works, and turning that into decisions. Outside my day job I build things of my own: I co-founded a café, created a design brand, launched e-commerce stores and shipped an iOS game. <span>8 years across e-commerce, marketplaces, quick commerce, telecom and retail. Based in Istanbul, open to relocating within the EU and UK.</span></p>
+    <p class="lede">I work where analytics meets growth: helping marketing, product and commercial teams find out what actually works, and turning that into decisions. I also lead AI transformation in my team, from automated reporting to AI agents. Outside my day job I build things of my own: I co-founded a café, created a design brand, launched e-commerce stores and build mobile products, including my first iOS game. <span>8 years across e-commerce, marketplaces, quick commerce, telecom and retail. Based in Istanbul, open to roles in Istanbul, the EU and the UK.</span></p>
     <div class="links">
       <a href="mailto:azeynepalbayrak@gmail.com">azeynepalbayrak@gmail.com</a>
       <a href="https://www.linkedin.com/in/albayrakzeynep">LinkedIn</a>
@@ -115,6 +115,7 @@ footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
       <div class="fact"><b>Experimentation</b><span>A/B tests, lift tests and geo tests with matched test and control groups</span></div>
       <div class="fact"><b>Measurement</b><span>Attribution, funnel and cohort analysis, marketing efficiency</span></div>
       <div class="fact"><b>Analytics foundations</b><span>Tracking design, implementation audits, data quality</span></div>
+      <div class="fact"><b>AI transformation</b><span>Automated reporting, AI agents, and training teams to work with AI</span></div>
       <div class="fact"><b>Decision support</b><span>Executive reporting, self-service dashboards, internal consulting</span></div>
     </div>
   </div>
@@ -126,12 +127,33 @@ footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
     <p class="sub">Selected work, told as problem, approach and outcome. Company data stays confidential, so outcomes are described by direction rather than figures.</p>
 
     <article class="case">
+      <div class="case-head"><h3>AI transformation: from recurring reports to AI agents</h3><span class="where">Decathlon Turkey</span></div>
+      <span class="status">In progress</span>
+      <dl class="grid">
+        <dt>Context</dt>
+        <dd>Recurring reports and repeated requests take up time that analysts could spend on harder questions, and business teams need answers without waiting in a queue.</dd>
+        <dt>Question</dt>
+        <dd>Which parts of the work can be automated or handed to AI, and how do we help more teams use data themselves?</dd>
+        <dt>Approach</dt>
+        <dd><ul>
+          <li><b>Automate:</b> set up scheduled queries, KPI alerts and automated OKR updates in Databricks, supported by Genie One, for leadership and CRM teams.</li>
+          <li><b>Build:</b> currently developing AI agents that take over repetitive tasks.</li>
+          <li><b>Enable:</b> help business teams use data in their daily decisions, and train data teams worldwide on AI in a programme planned with the global team.</li>
+          <li><b>Steer:</b> help shape the team's data and AI strategy, looking for the processes where AI saves the most effort.</li>
+        </ul></dd>
+        <dt>Where it stands</dt>
+        <dd>Automated reporting and alerts are in use. The agents are being built, and the training programme has just started.</dd>
+      </dl>
+      <div class="tags"><span>AI agents</span><span>Databricks Genie One</span><span>Automation</span><span>AI training</span><span>Data &amp; AI strategy</span></div>
+    </article>
+
+    <article class="case">
       <div class="case-head"><h3>Testing a new-customer incentive with warehouse-level geo tests</h3><span class="where">Getir · France, Italy, Iberia</span></div>
       <dl class="grid">
         <dt>Context</dt>
         <dd>An app-first quick-commerce business scaling in three European markets. New customers received a discount spread over their first five orders, and that ladder was a major lever for acquisition cost.</dd>
         <dt>Question</dt>
-        <dd>Could a lower, flatter incentive ladder keep new customers ordering while costing less, at a time when outdoor advertising was being reduced?</dd>
+        <dd>Could a lower, flatter incentive ladder keep new customers ordering while costing less?</dd>
         <dt>Approach</dt>
         <dd><ul>
           <li>Paired warehouses whose areas behaved similarly, and ran one as test and one as control, so the comparison was area against area rather than before against after.</li>
@@ -142,7 +164,6 @@ footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
         <dd>Results fed into how discount levels were tuned for each market's growth phase, with winning mechanics rolled out more widely.</dd>
       </dl>
       <div class="tags"><span>Geo testing</span><span>Incrementality</span><span>Promo economics</span><span>Tableau</span><span>Multi-market</span></div>
-      <a class="artifact" href="https://github.com/zeynepalbayrak/geo-lift-testing/blob/main/geo_test_case_study.ipynb">See the method rebuilt on synthetic data → notebook</a>
     </article>
 
     <article class="case">
@@ -150,19 +171,36 @@ footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
       <span class="status">In progress</span>
       <dl class="grid">
         <dt>Context</dt>
-        <dd>A loyalty mechanic (member points above a spend threshold) had been used on special days for a long time without ever being tested against an alternative.</dd>
+        <dd>A long-running loyalty campaign had not been tested against an alternative.</dd>
         <dt>Question</dt>
         <dd>Does the campaign create extra spending, or does it mostly reward purchases that would have happened anyway? And would a different offer work better?</dd>
         <dt>Approach</dt>
         <dd><ul>
-          <li>Phase 1 (running): a lift test on digital customers the business wants to move towards omnichannel shopping, comparing offers against a control group.</li>
-          <li>Phase 2 (designed): a store-level geo test, pairing test and control stores in the same city with similar customer profiles.</li>
+          <li>Running a lift test with digital customers, comparing offers against a control group.</li>
+          <li>Designed the method for a store-level follow-up, using matched test and control stores.</li>
         </ul></dd>
         <dt>Why it matters</dt>
         <dd>It replaces a habit with evidence: the decision on whether to keep, change or drop the campaign will rest on measured incremental impact rather than on campaign-period sales alone.</dd>
       </dl>
       <div class="tags"><span>Lift testing</span><span>Test design</span><span>CRM</span><span>Databricks</span><span>Omnichannel</span></div>
-      <a class="artifact" href="https://github.com/zeynepalbayrak/geo-lift-testing/blob/main/loyalty_lift_test_design.md">Read the one-page test design →</a>
+    </article>
+
+    <article class="case">
+      <div class="case-head"><h3>Measuring store conversion by joining physical traffic with sales</h3><span class="where">Decathlon Turkey</span></div>
+      <dl class="grid">
+        <dt>Context</dt>
+        <dd>Sales alone cannot show how well a store turns visitors into customers. That takes physical traffic data, joined with sales and reliable enough to act on.</dd>
+        <dt>Approach</dt>
+        <dd><ul>
+          <li>Built a pipeline in Databricks that joins store-level visitor counts with sales.</li>
+          <li>Added automated data quality alerts, so unusual counts are checked before anyone acts on them.</li>
+          <li>Compared results with historical levels to check consistency.</li>
+          <li>Modelled smaller, purpose-built tables for store reporting, to reduce query cost and dashboard load time.</li>
+        </ul></dd>
+        <dt>Outcome</dt>
+        <dd>Conversion can be read store by store, with a data quality check in front of the number.</dd>
+      </dl>
+      <div class="tags"><span>ETL</span><span>Data modelling</span><span>Data quality</span><span>Databricks</span><span>SQL</span></div>
     </article>
 
     <article class="case">
@@ -189,7 +227,7 @@ footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
         <dt>Approach</dt>
         <dd><ul>
           <li>Designed tests with the CRO team, for example surfacing existing offers on high-traffic, high-bounce pages.</li>
-          <li>Used Insider to show a clearer message and next step for a frequently recurring payment error, instead of waiting for a slower IT text change.</li>
+          <li>Used Insider to give customers clearer messages and next steps at points where they got stuck.</li>
           <li>Set up segment-based on-site campaigns, such as targeted offers for customers who had visited but not bought in recent months, and related campaigns on relevant pages during peak periods like Black Friday.</li>
           <li>Measured campaigns from segment and funnel analysis against control groups; for simple placements, made the limits of event-to-conversion reporting explicit.</li>
         </ul></dd>
@@ -240,7 +278,7 @@ footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
   <div class="wrap">
     <h2>Experience</h2>
     <ul class="timeline">
-      <li><div class="when">Oct 2025 – present</div><div><b>Decathlon · Senior Data Analyst</b><span>Monthly reporting to the Country CEO, data quality, self-service dashboards for five business teams, experimentation and AI-driven automation.</span></div></li>
+      <li><div class="when">Oct 2025 – present</div><div><b>Decathlon · Senior Data Analyst</b><span>Monthly reporting to the Country CEO, data quality, dashboards for business teams, experimentation, automated KPI reporting in Databricks, and AI training for Decathlon's data teams worldwide.</span></div></li>
       <li><div class="when">Jan – Sep 2025</div><div><b>We Süreyya · Co-Founder</b><span>Full-time operational ownership of the coffee shop and community space I co-founded in 2021.</span></div></li>
       <li><div class="when">2023 – 2025</div><div><b>Turkcell · Traffic Growth, Analytics &amp; Insight Manager</b><span>Attribution and lift testing, GA4 migration, CRO and on-site testing, analytics agency management.</span></div></li>
       <li><div class="when">2021 – 2023</div><div><b>Getir · Growth Marketing Executive, EU</b><span>Promo-led acquisition across France, Italy and Iberia, geo tests, CAC and cohort dashboards.</span></div></li>
@@ -254,8 +292,19 @@ footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
 <section id="side">
   <div class="wrap">
     <h2>Beyond analytics</h2>
-    <p class="sub">Things I have built and run myself. They keep me close to the other side of the numbers: customers, products, prices and the day-to-day of a small business.</p>
+    <p class="sub">Things I have built and run myself, from mobile products to a café. They keep me close to the other side of the numbers: users, products, prices and the day-to-day of a small business.</p>
     <div class="side">
+      <div class="card">
+        <h3>Wobble Tower: Jelly Storm</h3>
+        <div class="role">iOS game · 2026 · Pre-release</div>
+        <p>My first iOS game, designed and built with AI-assisted development. The tower swings like a pendulum, and the player keeps it standing through wind, storm and lightning. Currently in pre-release.</p>
+        <a href="/block-stack/">Game page →</a>
+      </div>
+      <div class="card">
+        <h3>Social app</h3>
+        <div class="role">Mobile app · 2026 · In development</div>
+        <p>A social app that connects with music platforms such as Spotify, Deezer and SoundCloud. Built with AI-assisted development using Claude Opus and GPT Astra.</p>
+      </div>
       <div class="card">
         <h3>We Süreyya</h3>
         <div class="role">Co-Founder · 2021 – present</div>
@@ -274,12 +323,6 @@ footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
         <p>My own design brand of colourful home objects, made to order in Istanbul: vases and lighter cases in named models and a small colour range. I designed the products, the logo and the brand identity from scratch, priced the range against niche design brands rather than commodity makers, and planned the launch: a pre-order test with existing followers before opening the online store on Shopier.</p>
         <a href="https://www.shopier.com/bonbonstudio">Shop on Shopier →</a>
       </div>
-      <div class="card">
-        <h3>Wobble Tower: Jelly Stack</h3>
-        <div class="role">Indie iOS game · 2026</div>
-        <p>My first iOS game, built with Python and AI-assisted development and taken through App Store review. A social app is in development.</p>
-        <a href="/block-stack/">Game page →</a>
-      </div>
     </div>
   </div>
 </section>
@@ -288,10 +331,10 @@ footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
   <div class="wrap">
     <h2>Toolbox</h2>
     <div class="tools">
-      <div><b>Data</b>SQL, Python, Databricks, BigQuery, Hive, AWS</div>
+      <div><b>Data</b>SQL, Python, Databricks, BigQuery, Airflow, Astro, Hive, AWS</div>
       <div><b>BI</b>Tableau, Looker Studio, Power BI, Qlik Sense</div>
       <div><b>Product &amp; marketing analytics</b>GA4, Firebase, Mixpanel, Amplitude, Insider, AppsFlyer, Adjust, Sensor Tower</div>
-      <div><b>AI</b>Claude, Codex, Gemini, NotebookLM</div>
+      <div><b>AI</b>Claude, Codex, Gemini, NotebookLM, Databricks Genie One</div>
     </div>
   </div>
 </section>
